@@ -25,14 +25,14 @@
 
 # Release to Debian/Ubuntu
 1. Rename `deb` package to `worklog-reminder-${VERSION}.${ARCH}.deb`
-  1. For example `worklog-reminder-1.0.0-beta.4.amd64.deb`
+   1. For example `worklog-reminder-1.0.0-beta.4.amd64.deb`
 1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
-  1. Or use CLI TOOL `cloudsmith push deb doka-nt/worklog-reminder/any-distro/any-version worklog-reminder-1.0.0-beta.4.amd64.deb`
+   1. Or use CLI TOOL `cloudsmith push deb doka-nt/worklog-reminder/any-distro/any-version worklog-reminder-1.0.0-beta.4.amd64.deb`
 1. Users will get update as soon as they run `apt-get update && apt-get upgrade worklog-reminder`
 
 
 # Release to RPM-based Linux
 1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
-  1. Fedora: `cloudsmith push rpm doka-nt/worklog-reminder/fedora/any-version worklog-reminder.rpm`
-  1. OpenSuse: `cloudsmith push rpm doka-nt/worklog-reminder/opensuse/any-version worklog-reminder.rpm`
+   1. Fedora: `cloudsmith push rpm doka-nt/worklog-reminder/fedora/any-version worklog-reminder.rpm`
+   1. OpenSuse: `cloudsmith push rpm doka-nt/worklog-reminder/opensuse/any-version worklog-reminder.rpm`
 1. Users will get update as soon as they run `yum update`
