@@ -1,4 +1,4 @@
-# Release policy
+# Policy
 - 1 release per month, at first 10 days of month
 - Every release has to have associated milestone
 - Not completed issues moved to next release milestone
