@@ -3,7 +3,7 @@
 - Every release has to have associated milestone
 - Not completed issues moved to next release milestone
 
-# How to release (checklist)
+# Release checklist
 1. Create and push git tag with version name: `v1.0.0`
 1. Build packages for all platforms
    1. Linux: `deb`, `rpm`, `zip`
@@ -22,3 +22,9 @@
 1. Fill description with a list of completed issues in release milestone. 
    1. Issue links must be provided at the end of each line
 1. Publish release! Users will be notified about new version from 0 to 15 minutes
+
+# Release to Debian/Ubuntu
+1. Rename `deb` package to `worklog-reminder-${VERSION}.${ARCH}.deb`
+  1. For example `worklog-reminder-1.0.0-beta.4.amd64.deb`
+1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
+1. Users will get update as soon as they run `apt-get update && apt-get upgrade worklog-reminder`
