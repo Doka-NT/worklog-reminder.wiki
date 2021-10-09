@@ -29,3 +29,9 @@
 1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
   1. Or use CLI TOOL `cloudsmith push deb doka-nt/worklog-reminder/any-distro/any-version worklog-reminder-1.0.0-beta.4.amd64.deb`
 1. Users will get update as soon as they run `apt-get update && apt-get upgrade worklog-reminder`
+
+
+# Release to RPM-based Linux
+1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
+  1. Or use CLI TOOL `cloudsmith push rpm doka-nt/worklog-reminder/any-distro/any-version worklog-reminder.rpm`
+1. Users will get update as soon as they run `yum update`
