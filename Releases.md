@@ -27,4 +27,5 @@
 1. Rename `deb` package to `worklog-reminder-${VERSION}.${ARCH}.deb`
   1. For example `worklog-reminder-1.0.0-beta.4.amd64.deb`
 1. Upload package to https://cloudsmith.io/~doka-nt/repos/worklog-reminder/packages/
+  1. Or use CLI TOOL `cloudsmith push deb doka-nt/worklog-reminder/any-distro/any-version worklog-reminder-1.0.0-beta.4.amd64.deb`
 1. Users will get update as soon as they run `apt-get update && apt-get upgrade worklog-reminder`
