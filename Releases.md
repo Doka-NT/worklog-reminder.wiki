@@ -21,6 +21,9 @@
    1. `Worklog.Reminder.Setup.exe`
 1. Fill description with a list of completed issues in release milestone. 
    1. Issue links must be provided at the end of each line
+1. Publish Linux package:
+   1. [For Debian/Ubuntu](https://github.com/Doka-NT/worklog-reminder/wiki/Releases#release-to-debianubuntu)
+   1. [For RPM-based](https://github.com/Doka-NT/worklog-reminder/wiki/Releases#release-to-rpm-based-linux)
 1. Publish release! Users will be notified about new version from 0 to 15 minutes
 
 # Release to Debian/Ubuntu
