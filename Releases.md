@@ -4,6 +4,7 @@
 - Not completed issues moved to next release milestone
 
 # Release checklist
+1. [Start](https://app.qase.io/run/WR) and complete test run with `Release` plan at [Worklog Reminder Qase project](https://app.qase.io/project/WR)
 1. Create and push git tag with version name: `v1.0.0`
 1. Build packages for all platforms
    1. Linux: `deb`, `rpm`, `zip`
