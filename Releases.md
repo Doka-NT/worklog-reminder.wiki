@@ -12,7 +12,7 @@
    1. Windows: `exe`
 1. Upload artifacts to new Github Release
    1. You can use `GITHUB_TOKEN=$GITHUB_TOKEN yarn run publish` to automatically upload artifacts 
-   1. Pre-built artifacts available in [Circle CI builds](https://app.circleci.com/pipelines/github/Doka-NT/worklog-reminder?branch=main)
+   1. Pre-built artifacts available at [Github Actions](https://github.com/Doka-NT/worklog-reminder/actions?query=branch%3Amain+)
 1. Rename assets according the list bellow:
    1. `worklog-reminder.amd64.deb`
    1. `worklog-reminder.x86_64.rpm`
